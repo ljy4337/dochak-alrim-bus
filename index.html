@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="정해둔 시간에 버스 도착정보를 확인하는 iPhone 앱 도착알림의 기능과 데이터 출처를 안내합니다.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f3f6fb">
+  <title>도착알림 — iPhone 버스 도착 안내</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="state">iPhone 앱 · 출시 준비 중</p>
+        <h1 id="title">도착알림</h1>
+        <p class="lead">정해둔 시간에 버스 도착정보를 확인하세요.</p>
+        <p>정류소와 타고 싶은 노선을 등록하면 남은 시간과 정류장 수를 한눈에 볼 수 있어요.</p>
+      </div>
+      <figure>
+        <img src="./arrivals.png" width="416" height="900" alt="도착알림 홈. 아파트 앞 정류소의 6번, 5-5번, 7번 버스 도착 예정 시간과 남은 정류장 수가 나열되어 있다.">
+        <figcaption>앱 홈 · 예시 데이터</figcaption>
+      </figure>
+    </section>
+
+    <section class="usage" aria-labelledby="usage-title">
+      <h2 id="usage-title">버스를 기다리는 동안</h2>
+      <dl>
+        <dt>탈 수 있는 노선을 한 화면에</dt>
+        <dd>같은 정류소에 정차하는 여러 노선의 도착 예정 시간과 남은 정류장 수를 함께 확인할 수 있어요.</dd>
+        <dt>요일과 시간대별로 다른 일정</dt>
+        <dd>출근과 퇴근처럼 이용하는 정류소나 노선이 다른 경우 각각 등록할 수 있어요.</dd>
+        <dt>잠금화면과 다이내믹 아일랜드</dt>
+        <dd>등록한 시간대에 도착정보를 표시하고, 일정이 끝나거나 ‘탑승했어요’를 누르면 표시를 종료해요.</dd>
+      </dl>
+    </section>
+
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">공공데이터 활용</h2>
+      <ul>
+        <li><a href="https://www.data.go.kr/data/15080346/openapi.do">경기도 버스도착정보 조회</a><span>비공개 테스트에 사용하고 있습니다.</span></li>
+        <li><a href="https://www.data.go.kr/data/15000314/openapi.do">서울특별시 버스도착정보조회 서비스</a><span>서울 지역의 실시간 도착 연동을 준비 중입니다.</span></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>

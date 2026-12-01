@@ -1,0 +1,41 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: #142941;
+  background: #f3f6fb;
+  font-size: 100%;
+  line-height: 1.65;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 67rem; margin: auto; padding: 0 clamp(1.25rem, 5vw, 3rem) 4rem; }
+section { padding: clamp(2rem, 6vw, 4.5rem) 0; }
+section + section { border-top: 1px solid #c7d4e5; }
+h1, h2, p, figure, dl, dd, ul { margin: 0; }
+h1 { font-size: clamp(3.3rem, 8vw, 5.5rem); letter-spacing: -.075em; line-height: 1.05; }
+h2 { font-size: clamp(1.6rem, 4vw, 2.25rem); letter-spacing: -.04em; margin-bottom: 1.25rem; }
+p, dd, .sources span { color: #415570; }
+a { color: #17459a; text-underline-offset: .18em; }
+a:focus-visible { outline: 2px solid #17459a; outline-offset: .25rem; }
+
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(12rem, 17.5rem); gap: clamp(1.5rem, 7vw, 5rem); align-items: center; }
+.state { color: #17459a; font-weight: 700; margin-bottom: .9rem; }
+.lead { color: #142941; font-weight: 650; font-size: clamp(1.15rem, 3vw, 1.65rem); margin: 1.3rem 0 .5rem; word-break: keep-all; }
+.intro p:last-child { max-width: 27rem; }
+figure { max-width: 17.5rem; justify-self: center; }
+figure img { display: block; width: 100%; height: auto; border: 1px solid #c7d4e5; border-radius: 1.9rem; box-shadow: 0 14px 38px #14294120; }
+figcaption { color: #415570; text-align: center; margin-top: .7rem; font-size: .9rem; }
+
+dl { display: grid; grid-template-columns: minmax(11rem, 1fr) 2fr; column-gap: 1.2rem; row-gap: 1.2rem; }
+dt { font-weight: 700; }
+ul { list-style: none; padding: 0; }
+li + li { margin-top: .9rem; }
+.sources span { display: block; }
+
+@media (max-width: 40rem) {
+  .intro { grid-template-columns: 1fr; }
+  figure { max-width: min(72vw, 15rem); }
+  dl { display: block; }
+  dd { margin: .2rem 0 1rem; }
+}
